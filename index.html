@@ -8,7 +8,8 @@
   <meta property="og:title" content="URLIPLAN | Diseño, producción e instalación integral">
   <meta property="og:description" content="Tu proyecto, nuestro compromiso. Soluciones integrales desde el diseño hasta la instalación final.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="img/logo.png">
+  <meta property="og:image" content="img/ejemplos.jpg">
+  <meta property="og:image:alt" content="Collage de proyectos reales de URLIPLAN">
   <meta property="og:locale" content="es_ES">
   <link rel="icon" href="img/icono.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +23,10 @@
     "name": "URLIPLAN",
     "description": "Artes gráficas, señalética y gestión CAPEX.",
     "email": "proyectos@urliplan.es",
-    "telephone": "+34 685 840 520",
+    "telephone": [
+      "+34 685 840 520",
+      "+34 615 983 949"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Calle Sebastián Elcano, 32, Oficina 36 P",
@@ -33,7 +37,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header" id="cabecera">
@@ -55,6 +59,7 @@
           <li><a href="#ejemplos">Ejemplos</a></li>
           <li><a href="#proceso">Proceso</a></li>
           <li><a href="#sectores">Sectores</a></li>
+          <li><a href="#por-que-urliplan">Por qué URLIPLAN</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
         <a class="button button-primary header-cta" href="#contacto">Pedir presupuesto</a>
@@ -62,7 +67,7 @@
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
     <section class="hero" id="inicio" aria-labelledby="titulo-portada">
       <div class="hero-inner container">
         <div class="hero-copy">
@@ -115,7 +120,6 @@
     <section class="services section-light" id="servicios" aria-labelledby="titulo-servicios">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow section-eyebrow">Servicios</p>
           <h2 id="titulo-servicios">Un único partner para todo el proyecto</h2>
         </div>
 
@@ -285,11 +289,379 @@
       </div>
     </section>
 
-    <!-- Ejemplos: sección pendiente. -->
-    <!-- Proceso: sección pendiente. -->
-    <!-- Sectores: sección pendiente. -->
-    <!-- Contacto: sección pendiente. -->
+    <section class="examples" id="ejemplos" aria-labelledby="titulo-ejemplos">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="titulo-ejemplos">Ejemplos visuales de nuestras soluciones</h2>
+          <p class="examples-intro">Un collage de proyectos reales.</p>
+        </div>
+        <button class="examples-image-button" type="button" aria-label="Ampliar collage de proyectos reales">
+          <img src="img/ejemplos.jpg" alt="Collage de proyectos reales de URLIPLAN" width="1536" height="1024" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <dialog class="visual-lightbox" aria-label="Vista ampliada de ejemplos visuales">
+      <button class="visual-lightbox-close" type="button" aria-label="Cerrar visor">&times;</button>
+      <img src="img/ejemplos.jpg" alt="Collage de proyectos reales de URLIPLAN" width="1536" height="1024" loading="lazy">
+    </dialog>
+
+    <section class="process section-dark" id="proceso" aria-labelledby="titulo-proceso">
+      <div class="container">
+        <div class="section-heading section-heading-dark">
+          <h2 id="titulo-proceso">Proceso de trabajo</h2>
+          <p class="section-intro">Un sistema claro para reducir imprevistos y asegurar el resultado final.</p>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step">
+            <span class="process-number">01</span>
+            <h3>Briefing</h3>
+            <p>Objetivos, espacios, identidad y necesidades.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">02</span>
+            <h3>Levantamiento</h3>
+            <p>Mediciones, fotografías, planos y condicionantes.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">03</span>
+            <h3>Propuesta</h3>
+            <p>Diseño, materiales, acabados y presupuesto.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">04</span>
+            <h3>Aprobación</h3>
+            <p>Artes finales, muestras y validación.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">05</span>
+            <h3>Producción</h3>
+            <p>Fabricación y control de calidad.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">06</span>
+            <h3>Instalación</h3>
+            <p>Montaje coordinado y puesta en servicio.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">07</span>
+            <h3>Cierre</h3>
+            <p>Revisión, reposiciones y documentación final.</p>
+          </li>
+        </ol>
+
+        <p class="process-closing">Un flujo único desde la necesidad inicial hasta la entrega.</p>
+      </div>
+    </section>
+
+    <section class="sectors section-light" id="sectores" aria-labelledby="titulo-sectores">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="titulo-sectores">Sectores y tipos de proyecto</h2>
+          <p class="section-intro">Capacidad para trabajar tanto en proyectos puntuales como en implantaciones globales.</p>
+        </div>
+
+        <div class="sector-list">
+          <article class="sector-row">
+            <h3>Hospitality</h3>
+            <p>Hoteles, resorts, aparthoteles y restaurantes.</p>
+          </article>
+          <article class="sector-row">
+            <h3>Residencial</h3>
+            <p>Residencias, apartamentos, coliving y promociones.</p>
+          </article>
+          <article class="sector-row">
+            <h3>Corporativo</h3>
+            <p>Oficinas, sedes, edificios y centros de trabajo.</p>
+          </article>
+          <article class="sector-row">
+            <h3>Retail y servicios</h3>
+            <p>Comercios, clínicas, centros de servicios y establecimientos.</p>
+          </article>
+          <article class="sector-row">
+            <h3>Reformas</h3>
+            <p>Reposicionamiento, renovación de imagen y actualización de señalética.</p>
+          </article>
+          <article class="sector-row">
+            <h3>Nuevas aperturas</h3>
+            <p>Implantación completa, preapertura y puesta en marcha.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-section section-dark" id="por-que-urliplan" aria-labelledby="titulo-valor">
+      <div class="container">
+        <div class="section-heading section-heading-dark">
+          <h2 id="titulo-valor">Más control. Menos complejidad.</h2>
+          <p class="section-intro">Un resultado coherente en todos tus espacios.</p>
+        </div>
+
+        <div class="value-grid">
+          <article class="value-item">
+            <h3>Un solo partner</h3>
+            <p>Diseño, producción, logística e instalación coordinados.</p>
+          </article>
+          <article class="value-item">
+            <h3>Control de costes</h3>
+            <p>Presupuestos claros por partidas y seguimiento del alcance.</p>
+          </article>
+          <article class="value-item">
+            <h3>Control de plazos</h3>
+            <p>Planificación de fabricación e instalación alineada con la obra.</p>
+          </article>
+          <article class="value-item">
+            <h3>Imagen homogénea</h3>
+            <p>Misma calidad y criterios visuales en todos los espacios.</p>
+          </article>
+          <article class="value-item">
+            <h3>Flexibilidad</h3>
+            <p>Desde una intervención puntual hasta una implantación completa.</p>
+          </article>
+          <article class="value-item">
+            <h3>Escalabilidad</h3>
+            <p>Capacidad para replicar soluciones en varios centros o ubicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="collaboration-section section-light" aria-labelledby="titulo-colaboracion">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="titulo-colaboracion">Cómo trabajamos contigo</h2>
+          <p class="section-intro">Nos adaptamos a la forma de contratación y organización de cada proyecto.</p>
+        </div>
+
+        <ul class="collaboration-list">
+          <li>
+            <h3>Proyecto llave en mano</h3>
+            <p>Definición, producción, logística, instalación y cierre.</p>
+          </li>
+          <li>
+            <h3>Por partidas</h3>
+            <p>Contratación independiente de diseño, producción o instalación.</p>
+          </li>
+          <li>
+            <h3>Multisite</h3>
+            <p>Implantaciones repetitivas en diferentes hoteles, residencias o edificios.</p>
+          </li>
+          <li>
+            <h3>Mantenimiento</h3>
+            <p>Reposición, actualización gráfica y pequeñas intervenciones.</p>
+          </li>
+          <li>
+            <h3>CAPEX programado</h3>
+            <p>Plan anual de renovación y mejora con planificación de inversiones.</p>
+          </li>
+          <li>
+            <h3>Apoyo a obra</h3>
+            <p>Proveedor especializado integrado en el equipo de proyecto.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq-section section-light" aria-labelledby="titulo-preguntas">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" name="preguntas-frecuentes">
+            <summary>
+              <span>¿Qué incluye un proyecto llave en mano?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Definición, producción, logística, instalación y cierre.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="preguntas-frecuentes">
+            <summary>
+              <span>¿Se puede contratar solo una parte del proyecto?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Por partidas: contratación independiente de diseño, producción o instalación.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="preguntas-frecuentes">
+            <summary>
+              <span>¿Hay mantenimiento tras la instalación?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Reposición, actualización gráfica y pequeñas intervenciones.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="preguntas-frecuentes">
+            <summary>
+              <span>¿Se hacen implantaciones en varios centros?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Implantaciones repetitivas en diferentes hoteles, residencias o edificios.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="preguntas-frecuentes">
+            <summary>
+              <span>¿Cómo es el proceso de trabajo?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <ol>
+                <li>Briefing: objetivos, espacios, identidad y necesidades.</li>
+                <li>Levantamiento: mediciones, fotografías, planos y condicionantes.</li>
+                <li>Propuesta: diseño, materiales, acabados y presupuesto.</li>
+                <li>Aprobación: artes finales, muestras y validación.</li>
+                <li>Producción: fabricación y control de calidad.</li>
+                <li>Instalación: montaje coordinado y puesta en servicio.</li>
+                <li>Cierre: revisión, reposiciones y documentación final.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-dark" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <div class="section-heading section-heading-dark">
+          <h2 id="titulo-contacto">Hagamos de tu proyecto una realidad</h2>
+          <p class="section-intro">Cuéntanos qué necesitas y te responderemos con una propuesta.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-details">
+            <h3>Datos de contacto</h3>
+            <address class="contact-address">
+              <p>
+                <span>Correo electrónico</span>
+                <a href="mailto:proyectos@urliplan.es">proyectos@urliplan.es</a>
+              </p>
+              <p>
+                <span>Teléfonos</span>
+                <span>
+                  <a href="tel:+34685840520">685 840 520</a>
+                  <span aria-hidden="true"> · </span>
+                  <a href="tel:+34615983949">615 983 949</a>
+                </span>
+              </p>
+              <p>
+                <span>Dirección</span>
+                <span>Calle Sebastián Elcano, 32, Oficina 36 P, 28012 Madrid</span>
+              </p>
+            </address>
+
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps?q=Calle+Sebasti%C3%A1n+Elcano,+32,+Oficina+36+P,+28012+Madrid&output=embed"
+                title="Mapa de la dirección de URLIPLAN en Calle Sebastián Elcano, 32, Madrid"
+                loading="lazy">
+              </iframe>
+            </div>
+            <a class="map-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Sebasti%C3%A1n+Elcano%2C+32%2C+Oficina+36+P%2C+28012+Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+
+          <form class="contact-form" action="https://formspree.io/f/TU_ID_AQUI" method="POST" novalidate>
+            <div class="form-fields">
+              <div class="form-field">
+                <label for="contact-name">Nombre <span>(obligatorio)</span></label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error">
+                <span class="field-error" id="contact-name-error" hidden></span>
+              </div>
+              <div class="form-field">
+                <label for="contact-company">Empresa <span>(opcional)</span></label>
+                <input id="contact-company" name="company" type="text" autocomplete="organization">
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Correo electrónico <span>(obligatorio)</span></label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
+                <span class="field-error" id="contact-email-error" hidden></span>
+              </div>
+              <div class="form-field">
+                <label for="contact-phone">Teléfono <span>(opcional)</span></label>
+                <input id="contact-phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="contact-project">Tipo de proyecto <span>(opcional)</span></label>
+                <select id="contact-project" name="project">
+                  <option value="">Selecciona un tipo de proyecto</option>
+                  <option>Artes gráficas</option>
+                  <option>Señalética</option>
+                  <option>Gestión CAPEX</option>
+                  <option>Reforma o reposicionamiento</option>
+                  <option>Nueva apertura</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="contact-message">Mensaje <span>(obligatorio)</span></label>
+                <textarea id="contact-message" name="message" rows="5" required aria-describedby="contact-message-error"></textarea>
+                <span class="field-error" id="contact-message-error" hidden></span>
+              </div>
+              <div class="form-field form-field-wide">
+                <label class="privacy-field" for="contact-privacy">
+                  <input id="contact-privacy" name="privacy" type="checkbox" value="accepted" required aria-describedby="contact-privacy-error">
+                  <span>He leído y acepto la <a href="politica-privacidad.html">política de privacidad</a> <span>(obligatorio)</span></span>
+                </label>
+                <span class="field-error" id="contact-privacy-error" hidden></span>
+              </div>
+            </div>
+            <button class="button button-primary contact-submit" type="submit">Enviar mensaje</button>
+            <p class="form-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="footer-brand" href="#inicio" aria-label="URLIPLAN, volver al inicio">
+            <img src="img/icono.png" alt="" width="480" height="415" loading="lazy">
+            <span>URLIPLAN</span>
+          </a>
+          <p class="footer-tagline">Construimos · Elevamos · Visualizamos</p>
+        </div>
+
+        <div class="footer-contact">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="mailto:proyectos@urliplan.es">proyectos@urliplan.es</a></li>
+            <li><a href="tel:+34685840520">685 840 520</a></li>
+            <li><a href="tel:+34615983949">615 983 949</a></li>
+            <li>Calle Sebastián Elcano, 32, Oficina 36 P, 28012 Madrid</li>
+          </ul>
+        </div>
+
+        <nav class="footer-legal" aria-label="Información legal">
+          <h2>Información legal</h2>
+          <ul>
+            <li><a href="aviso-legal.html">Aviso legal</a></li>
+            <li><a href="politica-privacidad.html">Política de privacidad</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-copyright">© <span id="current-year"></span> URLIPLAN</p>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a class="floating-action whatsapp-link" href="https://wa.me/34685840520" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.712.226 1.36.194 1.872.118.571-.085 1.758-.718 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.002-5.45 4.437-9.884 9.889-9.884a9.826 9.826 0 0 1 7.006 2.901 9.826 9.826 0 0 1 2.898 7.009c-.003 5.45-4.438 9.884-9.89 9.884m8.413-18.296A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.332-1.661a11.882 11.882 0 0 0 5.658 1.441h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.398Z"/>
+      </svg>
+    </a>
+    <button class="floating-action back-to-top" type="button" aria-label="Volver arriba" hidden>
+      <span aria-hidden="true">↑</span>
+    </button>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
